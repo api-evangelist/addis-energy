@@ -64,25 +64,111 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Addis Energy is a Somerville, Massachusetts deep-tech energy company, founded in January 2025 out of
-research in the MIT Department of Materials Science and Engineering, developing Stimulated Geologic
-Ammonia — injecting nitrogen, water and engineered fluids into iron-rich subsurface rock and using
-the earth's own heat and pressure as the reactor to produce ammonia underground rather than in a
-Haber-Bosch plant.
+Addis Energy is a Somerville, Massachusetts deep-tech energy company founded in January 2025 out of research in the MIT Department of Materials Science and Engineering. It is developing Stimulated Geologic Ammonia — injecting nitrogen, water and engineered fluids into iron-rich subsurface rock and using the earth's own heat and pressure as the reactor to produce ammonia underground rather than in a Haber-Bosch plant. Founded by Michael Alexander (CEO), Charlie Mitchell (COO), Iwnetim Abate (Chief Science Officer) and Yet-Ming Chiang (Chief Strategy Officer), it has raised an $8.3M seed round plus a $4.5M ARPA-E award, backed by Engine Ventures, At One Ventures, Pillar VC, Voyager VC, Blindspot Ventures and Emerson Collective. It is not a software vendor: no developer program, portal, SDKs or product API. The only machine-readable interface it exposes is the WordPress core REST content API behind addisenergy.com, captured here for discovery and anonymously readable but read-only.
 
-**Addis Energy is not a software vendor.** It publishes no developer program, no developer portal,
-no API keys, no SDKs and no MCP server. Probed on 2026-09-07: `/openapi.json`, `/swagger.json`,
-`/graphql`, `/llms.txt` and every `/.well-known/` path returned 404, no package exists in any
-registry, and `https://github.com/addisenergy` returns 404.
+**Areas:** Company · Energy · Clean Energy · Ammonia · Climate Tech · Deep Tech · Geoscience · Subsurface · Materials Science · Hydrogen · Fertilizer
 
-The one machine-readable interface it does expose is the **WordPress core REST content API** behind
-its corporate website — anonymously readable, read-only, and self-describing at
-<https://addisenergy.com/wp-json/> (218 routes across 9 namespaces at capture). This repository
-profiles that surface: eight OpenAPI documents covering 21 operations, derived from the server's own
-published argument schemas and verified against live responses, plus the authentication, conventions,
-error, lifecycle, data-model and conformance artifacts that describe how it actually behaves.
+## Addis Energy on APIs.io
 
-- Website: <https://addisenergy.com/>
-- Technology: <https://addisenergy.com/technology/>
-- News: <https://addisenergy.com/blog/> (RSS: <https://addisenergy.com/feed/>)
-- API root: <https://addisenergy.com/wp-json/>
+Everything profiled for Addis Energy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/addis-energy/](https://apis.io/providers/addis-energy/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Addis Energy Website (WordPress REST)](https://apis.io/apis/addis-energy/addisenergy-com-website-wordpress-rest/) — The public WordPress REST API (wp-json) of the Addis Energy website at addisenergy.com: the route index of the site's content management system, catalogued…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [addis-energy-mcp.yml](https://apis.io/servers/addis-energy/addis-energy-mcp-yml/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Addis Energy Agentic Access](https://apis.io/agentic-access/addis-energy/addis-energy-agentic-access/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Addis Energy Authentication](https://apis.io/security/addis-energy/addis-energy-authentication/)
+- [Addis Energy Domain Security](https://apis.io/security/addis-energy/addis-energy-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Addis Energy Plans Pricing](https://apis.io/plans/addis-energy/addis-energy-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Addis Energy Rate Limits](https://apis.io/rate-limits/addis-energy/addis-energy-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://addisenergy.com/)
+- [Blog](https://addisenergy.com/blog/)
+- [Terms of service](https://addisenergy.com/terms-conditions/)
+- [Privacy policy](https://addisenergy.com/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 20.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 6.5 |
+| Contract governance | 18.2 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 25.6 |
+| Access clarity | 21.1 |
+
+**Agent readiness 11.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 20.5** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/addis-energy/](https://apis.io/providers/addis-energy/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Addis Energy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/addis-energy/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
